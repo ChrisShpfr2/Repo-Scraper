@@ -1,0 +1,6 @@
+{
+  "name": "RepoHarvester",
+  "description": "Continuous GitHub crawler and media extraction studio for open-source and vibe-coded software marketplaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
